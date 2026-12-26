@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="lib/PagingKit/PagingKit.csproj" />
+  <Project Path="specs/PagingKit.Tests/PagingKit.Tests.csproj" />
+</Solution>
