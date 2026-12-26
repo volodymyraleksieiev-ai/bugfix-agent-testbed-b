@@ -12,7 +12,7 @@ public static class Paginator
         ArgumentOutOfRangeException.ThrowIfLessThan(totalItems, 0);
         ArgumentOutOfRangeException.ThrowIfLessThan(pageSize, 1);
 
-        return totalItems / pageSize;
+        return (totalItems + pageSize - 1) / pageSize;
     }
 
     /// <summary>Copies the entries that belong to one page.</summary>
